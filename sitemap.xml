@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
+  <url>
+    <loc>https://grupulverde.ro/</loc>
+    <lastmod>2026-05-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://grupulverde.ro/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grupulverde.ro/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grupulverde.ro/"/>
+  </url>
+  <url>
+    <loc>https://grupulverde.ro/?lang=en</loc>
+    <lastmod>2026-05-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://grupulverde.ro/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grupulverde.ro/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grupulverde.ro/"/>
+  </url>
+
+  <url>
+    <loc>https://grupulverde.ro/misiune</loc>
+    <lastmod>2026-05-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://grupulverde.ro/misiune"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grupulverde.ro/misiune?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grupulverde.ro/misiune"/>
+  </url>
+  <url>
+    <loc>https://grupulverde.ro/misiune?lang=en</loc>
+    <lastmod>2026-05-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://grupulverde.ro/misiune"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grupulverde.ro/misiune?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grupulverde.ro/misiune"/>
+  </url>
+
+  <url>
+    <loc>https://grupulverde.ro/programe</loc>
+    <lastmod>2026-05-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://grupulverde.ro/programe"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grupulverde.ro/programe?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grupulverde.ro/programe"/>
+  </url>
+  <url>
+    <loc>https://grupulverde.ro/programe?lang=en</loc>
+    <lastmod>2026-05-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://grupulverde.ro/programe"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grupulverde.ro/programe?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grupulverde.ro/programe"/>
+  </url>
+
+  <url>
+    <loc>https://grupulverde.ro/program-digital</loc>
+    <lastmod>2026-05-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://grupulverde.ro/program-digital"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grupulverde.ro/program-digital?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grupulverde.ro/program-digital"/>
+  </url>
+  <url>
+    <loc>https://grupulverde.ro/program-digital?lang=en</loc>
+    <lastmod>2026-05-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://grupulverde.ro/program-digital"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grupulverde.ro/program-digital?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grupulverde.ro/program-digital"/>
+  </url>
+
+  <url>
+    <loc>https://grupulverde.ro/program-mediu</loc>
+    <lastmod>2026-05-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://grupulverde.ro/program-mediu"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grupulverde.ro/program-mediu?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grupulverde.ro/program-mediu"/>
+  </url>
+  <url>
+    <loc>https://grupulverde.ro/program-mediu?lang=en</loc>
+    <lastmod>2026-05-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://grupulverde.ro/program-mediu"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grupulverde.ro/program-mediu?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grupulverde.ro/program-mediu"/>
+  </url>
+
+  <url>
+    <loc>https://grupulverde.ro/program-gen</loc>
+    <lastmod>2026-05-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://grupulverde.ro/program-gen"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grupulverde.ro/program-gen?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grupulverde.ro/program-gen"/>
+  </url>
+  <url>
+    <loc>https://grupulverde.ro/program-gen?lang=en</loc>
+    <lastmod>2026-05-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://grupulverde.ro/program-gen"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grupulverde.ro/program-gen?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grupulverde.ro/program-gen"/>
+  </url>
+
+  <url>
+    <loc>https://grupulverde.ro/program-rural</loc>
+    <lastmod>2026-05-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://grupulverde.ro/program-rural"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grupulverde.ro/program-rural?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grupulverde.ro/program-rural"/>
+  </url>
+  <url>
+    <loc>https://grupulverde.ro/program-rural?lang=en</loc>
+    <lastmod>2026-05-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://grupulverde.ro/program-rural"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grupulverde.ro/program-rural?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grupulverde.ro/program-rural"/>
+  </url>
+
+  <url>
+    <loc>https://grupulverde.ro/impact</loc>
+    <lastmod>2026-05-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://grupulverde.ro/impact"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grupulverde.ro/impact?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grupulverde.ro/impact"/>
+  </url>
+  <url>
+    <loc>https://grupulverde.ro/impact?lang=en</loc>
+    <lastmod>2026-05-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://grupulverde.ro/impact"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grupulverde.ro/impact?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grupulverde.ro/impact"/>
+  </url>
+
+  <url>
+    <loc>https://grupulverde.ro/centrul</loc>
+    <lastmod>2026-05-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://grupulverde.ro/centrul"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grupulverde.ro/centrul?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grupulverde.ro/centrul"/>
+  </url>
+  <url>
+    <loc>https://grupulverde.ro/centrul?lang=en</loc>
+    <lastmod>2026-05-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://grupulverde.ro/centrul"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grupulverde.ro/centrul?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grupulverde.ro/centrul"/>
+  </url>
+
+  <url>
+    <loc>https://grupulverde.ro/parteneri</loc>
+    <lastmod>2026-05-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://grupulverde.ro/parteneri"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grupulverde.ro/parteneri?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grupulverde.ro/parteneri"/>
+  </url>
+  <url>
+    <loc>https://grupulverde.ro/parteneri?lang=en</loc>
+    <lastmod>2026-05-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://grupulverde.ro/parteneri"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grupulverde.ro/parteneri?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grupulverde.ro/parteneri"/>
+  </url>
+
+  <url>
+    <loc>https://grupulverde.ro/contact</loc>
+    <lastmod>2026-05-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://grupulverde.ro/contact"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grupulverde.ro/contact?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grupulverde.ro/contact"/>
+  </url>
+  <url>
+    <loc>https://grupulverde.ro/contact?lang=en</loc>
+    <lastmod>2026-05-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://grupulverde.ro/contact"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grupulverde.ro/contact?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grupulverde.ro/contact"/>
+  </url>
+
+  <url>
+    <loc>https://grupulverde.ro/doneaza</loc>
+    <lastmod>2026-05-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://grupulverde.ro/doneaza"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grupulverde.ro/doneaza?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grupulverde.ro/doneaza"/>
+  </url>
+  <url>
+    <loc>https://grupulverde.ro/doneaza?lang=en</loc>
+    <lastmod>2026-05-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://grupulverde.ro/doneaza"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grupulverde.ro/doneaza?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grupulverde.ro/doneaza"/>
+  </url>
+
+</urlset>

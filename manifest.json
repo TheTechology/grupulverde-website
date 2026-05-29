@@ -1,0 +1,14 @@
+{
+  "name": "Asociația Grupul Verde",
+  "short_name": "Grupul Verde",
+  "description": "ONG educație digitală și mediu — Adjud, Vrancea, România",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#0e0f0c",
+  "theme_color": "#9fe870",
+  "lang": "ro",
+  "icons": [
+    { "src": "/assets/logo.svg", "type": "image/svg+xml", "sizes": "any" },
+    { "src": "/assets/apple-touch-icon.png", "type": "image/png", "sizes": "180x180" }
+  ]
+}
